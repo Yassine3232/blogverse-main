@@ -1,0 +1,6 @@
+[submodule "2368229-blogverse-frontend"]
+	path = 2368229-blogverse-frontend
+	url = https://github.com/Yassine3232/blogverse-frontend.git
+[submodule "2368229-blogverse-backend"]
+	path = 2368229-blogverse-backend
+	url = https://github.com/Yassine3232/blogverse-backend.git
